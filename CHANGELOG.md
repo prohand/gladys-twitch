@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [0.2.4] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -73,7 +77,8 @@ the notes of the version's GitHub Release.
   UI-driven Release workflow, multi-arch image on ghcr.io, a GitHub Release for
   every version, Dependabot.
 
-[Unreleased]: https://github.com/prohand/gladys-twitch/compare/v0.2.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-twitch/compare/v0.2.5...HEAD
+[0.2.5]: https://github.com/prohand/gladys-twitch/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/prohand/gladys-twitch/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/prohand/gladys-twitch/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/prohand/gladys-twitch/compare/v0.2.1...v0.2.2
